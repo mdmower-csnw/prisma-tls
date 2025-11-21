@@ -1,0 +1,25 @@
+{
+  "name": "prisma-tls",
+  "version": "0.0.1",
+  "description": "Example of different TLS requirements for Prisma CLI client in v6 and v7",
+  "type": "module",
+  "scripts": {
+    "generate": "prisma generate",
+    "reset": "prisma migrate reset -f",
+    "seed": "prisma db seed"
+  },
+  "author": "Matt Mower <matt.mower@cornerstonenw.com>",
+  "license": "MIT",
+  "overrides": {
+    "hono": ">=4.10.3"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.0.0",
+    "@prisma/client": "^7.0.0",
+    "prisma": "^7.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

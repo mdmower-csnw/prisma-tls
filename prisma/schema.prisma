@@ -1,0 +1,17 @@
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/db/prisma"
+  moduleFormat = "esm"
+  engineType   = "client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model MyTable {
+  id   String @id @default(uuid()) @db.Uuid
+  name String
+
+  @@map("my_table")
+}

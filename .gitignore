@@ -1,0 +1,6 @@
+node_modules
+dist
+src/db/prisma
+
+.env
+localhost-root.crt
